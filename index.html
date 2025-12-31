@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Azwa Institute of Islamic Studies and Languages
+</title>
+  <!-- Swiper CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+<link rel="icon" type="image/png" href="logo.png" />
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+  .font-arabic {
+    font-family: 'Amiri', serif;
+  }
+</style>
+
+
+</head>
+<body class="font-sans">
+  <!-- Top Bar -->
+ <!-- Top Blue Bar -->
+<header id="mainHeader" class="fixed top-0 left-0 w-full z-50 bg-transparent transition-all duration-300">
+  <div class="max-w-7xl mx-auto flex items-center py-4 px-6">
+
+    <!-- Logo -->
+  <div class="flex items-center ml-12 md:ml-10">
+
+      <img src="NewLogoAzwa.png"
+           class="w-10 h-14 scale-[4.5] object-contain"
+           alt="logo" />
+    </div>
+
+    <!-- Desktop Menu -->
+    <nav class="hidden md:flex flex-1 justify-center items-center gap-10 text-white font-medium">
+      <a href="index.html" class="text-[#4F8FD9]">Home</a>
+      <a href="about.html" class="navLink hover:text-[#4F8FD9] transition">About</a>
+      <a href="courses.html" class="navLink hover:text-[#4F8FD9] transition">Courses</a>
+      <a href="fee.html" class="navLink hover:text-[#4F8FD9] transition">Fee Structure</a>
+      <a href="tutors.html" class="navLink hover:text-[#4F8FD9] transition">Our Tutors</a>
+      <a href="contact.html" class="navLink hover:text-[#4F8FD9] transition">Contact</a>
+    </nav>
+
+    <!-- ✅ Mobile Toggle (RIGHT SIDE FIX) -->
+    <button id="mobile-btn" class="md:hidden ml-auto text-3xl text-white">
+      ☰
+    </button>
+
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu"
+       class="hidden md:hidden bg-white px-6 py-4 shadow absolute top-full left-0 w-full z-50">
+    <a class="block py-2 border-b font-semibold text-[#4F8FD9]" href="index.html">Home</a>
+    <a class="block py-2 border-b" href="about.html">About</a>
+    <a class="block py-2 border-b" href="courses.html">Courses</a>
+        <a class="block py-2 border-b" href="fee.html">Fee Structure</a>
+            <a class="block py-2 border-b" href="tutors.html">Our Tutors</a>
+    <a class="block py-2" href="contact.html">Contact</a>
+  </div>
+</header>
+
+
+
+
+<script>
+const header = document.getElementById("mainHeader");
+const navLinks = document.querySelectorAll(".navLink");
+
+window.addEventListener("scroll", () => {
+  if (window.scrollY > 80) {
+    header.style.backgroundColor = "#1E4F91";
+    header.classList.add("shadow-md");
+  } else {
+    header.style.backgroundColor = "transparent";
+    header.classList.remove("shadow-md");
+  }
+});
+</script>
+
+
+
+<script>
+const mobileBtn = document.getElementById("mobile-btn");
+const mobileMenu = document.getElementById("mobile-menu");
+
+mobileBtn.addEventListener("click", () => {
+  mobileMenu.classList.toggle("hidden");
+});
+</script>
+
+
+
+<!-- HERO SLIDER -->
+<div class="relative w-full h-[80vh] md:h-[90vh] overflow-hidden">
+
+  <!-- Slides Wrapper -->
+  <div id="slider" class="w-full h-full relative">
+
+    <!-- SLIDE 1 -->
+    <div class="slide absolute inset-0 opacity-100">
+      <img src="slider1.png" class="w-full h-full object-cover" />
+
+      <!-- Dark Overlay -->
+      <div class="absolute inset-0 bg-black/60"></div>
+
+      <!-- Center Content -->
+      <div class="absolute inset-0 flex flex-col items-center justify-center text-center text-white px-6">
+
+      <p class="text-2xl md:text-3xl mb-5 font-arabic leading-none">
+  بِسْمِ ٱللّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ
+</p>
+
+
+        <h2 class="text-xl md:text-3xl font-light tracking-wide mb-3">
+          Welcome to Azwa Institute of Islamic Studies & Languages
+        </h2>
+
+        <h1 class="text-4xl md:text-6xl font-extrabold leading-tight max-w-4xl">
+          Islam guides us to peace through its timeless principles
+        </h1>
+
+      </div>
+    </div>
+
+    <!-- SLIDE 2 -->
+    <div class="slide absolute inset-0 opacity-0">
+      <img src="slider2.jpg" class="w-full h-full object-cover" />
+
+      <div class="absolute inset-0 bg-black/60"></div>
+
+      <div class="absolute inset-0 flex flex-col items-center justify-center text-center text-white px-6">
+
+      <p class="text-2xl md:text-3xl mb-5 font-arabic leading-none">
+  بِسْمِ ٱللّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ
+</p>
+
+        <h2 class="text-xl md:text-3xl font-light tracking-wide mb-3">
+          Welcome to Azwa Institute of Islamic Studies & Languages
+        </h2>
+
+        <h1 class="text-4xl md:text-6xl font-extrabold leading-tight max-w-4xl">
+          True peace comes from living Islamic principles
+        </h1>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- PREV BUTTON -->
+  <button id="prev"
+    class="absolute top-1/2 left-5 -translate-y-1/2 text-white text-5xl font-bold hover:scale-110 transition">
+    ‹
+  </button>
+
+  <!-- NEXT BUTTON -->
+  <button id="next"
+    class="absolute top-1/2 right-5 -translate-y-1/2 text-white text-5xl font-bold hover:scale-110 transition">
+    ›
+  </button>
+
+</div>
+<script>
+  let currentSlide = 0;
+  const slides = document.querySelectorAll(".slide");
+
+  function showSlide(index) {
+    slides.forEach((slide, i) => {
+      slide.style.opacity = (i === index ? "1" : "0");
+    });
+  }
+
+  document.getElementById("next").addEventListener("click", () => {
+    currentSlide = (currentSlide + 1) % slides.length;
+    showSlide(currentSlide);
+  });
+
+  document.getElementById("prev").addEventListener("click", () => {
+    currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+    showSlide(currentSlide);
+  });
+
+  // Auto Slide Every 5 Seconds
+  setInterval(() => {
+    currentSlide = (currentSlide + 1) % slides.length;
+    showSlide(currentSlide);
+  }, 5000);
+</script>
+
+<section class="w-full bg-white py-10 px-4">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10">
+
+    <!-- Left Image / Video -->
+    <div class="relative flex justify-center items-center">
+      <img
+        src="whychooseimg.jpg"
+        alt="Student"
+        class="rounded-lg shadow-lg w-full h-full object-cover"
+      />
+
+    
+    </div>
+
+    <!-- Right Content -->
+ 
+      <!-- Content -->
+      <div class="mt-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-[#071A38] mb-4">
+          Why Choose Us?
+        </h2>
+
+        <p class="text-gray-600 leading-relaxed mb-5">
+          Azwa Institute of Islamic Studies and Languages (AIISL) provides students with a complete and structured learning environment for Qur’an, Tajweed, Arabic, and Islamic knowledge.  
+          Our mission is to make high-quality Islamic education available to learners worldwide through flexible, online, and interactive classes.
+        </p>
+
+        <p class="text-gray-600 leading-relaxed">
+          With certified instructors, personalized study plans, and a strong student community, AIISL ensures that every learner beginner or advanced receives the best guidance.  
+          Join thousands of students growing spiritually, academically, and personally with Azwa Institute.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section 
+  class="relative py-20 bg-fixed bg-center bg-cover"
+  style="background-image: url('slider2.jpg');"
+>
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-[#062757]/80"></div>
+
+  <div class="relative max-w-7xl mx-auto px-6">
+    
+    <!-- Heading -->
+    <div class="text-center mb-14">
+      <h2 class="text-3xl md:text-4xl font-bold text-white">
+        Our Programs
+      </h2>
+      <p class="text-gray-200 mt-3 max-w-xl mx-auto">
+        Learn Islam with authentic knowledge, qualified tutors & structured courses
+      </p>
+    </div>
+
+    <!-- Cards -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+      <!-- Card -->
+      <a href="courses.html" class="group">
+        <div class="bg-white/90 backdrop-blur rounded-2xl p-8 text-center shadow-lg 
+                    transform transition duration-500 hover:-translate-y-3 hover:shadow-2xl">
+          <div class="w-14 h-14 mx-auto mb-6 rounded-full bg-[#E6F0FA] flex items-center justify-center">
+            <span class="w-3 h-3 rounded-full bg-[#062757]"></span>
+          </div>
+          <h3 class="text-lg font-semibold text-[#062757] group-hover:text-blue-700">
+            Islamic Studies
+          </h3>
+          <p class="text-gray-600 text-sm mt-2">
+            Learn core Islamic principles with authentic guidance
+          </p>
+        </div>
+      </a>
+
+      <a href="courses.html" class="group">
+        <div class="bg-white/90 backdrop-blur rounded-2xl p-8 text-center shadow-lg 
+                    transform transition duration-500 hover:-translate-y-3 hover:shadow-2xl">
+          <div class="w-14 h-14 mx-auto mb-6 rounded-full bg-[#E6F0FA] flex items-center justify-center">
+            <span class="w-3 h-3 rounded-full bg-[#062757]"></span>
+          </div>
+          <h3 class="text-lg font-semibold text-[#062757]">
+            Qur'an & Tajweed
+          </h3>
+          <p class="text-gray-600 text-sm mt-2">
+            Improve recitation, pronunciation & fluency
+          </p>
+        </div>
+      </a>
+
+      <a href="courses.html" class="group">
+        <div class="bg-white/90 backdrop-blur rounded-2xl p-8 text-center shadow-lg 
+                    transform transition duration-500 hover:-translate-y-3 hover:shadow-2xl">
+          <div class="w-14 h-14 mx-auto mb-6 rounded-full bg-[#E6F0FA] flex items-center justify-center">
+            <span class="w-3 h-3 rounded-full bg-[#062757]"></span>
+          </div>
+          <h3 class="text-lg font-semibold text-[#062757]">
+            Arabic Language
+          </h3>
+          <p class="text-gray-600 text-sm mt-2">
+            Speak, read & understand Arabic confidently
+          </p>
+        </div>
+      </a>
+
+      <a href="courses.html" class="group">
+        <div class="bg-white/90 backdrop-blur rounded-2xl p-8 text-center shadow-lg 
+                    transform transition duration-500 hover:-translate-y-3 hover:shadow-2xl">
+          <div class="w-14 h-14 mx-auto mb-6 rounded-full bg-[#E6F0FA] flex items-center justify-center">
+            <span class="w-3 h-3 rounded-full bg-[#062757]"></span>
+          </div>
+          <h3 class="text-lg font-semibold text-[#062757]">
+            Family Programs
+          </h3>
+          <p class="text-gray-600 text-sm mt-2">
+            Structured classes for kids & adults
+          </p>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+
+
+<section class="w-full bg-gray-100">
+  <div class="grid grid-cols-1 lg:grid-cols-2">
+
+    <!-- Left Image -->
+    <div class="h-[380px] sm:h-[450px] lg:h-auto">
+      <img 
+        src="homepageaboutsection.jpg" 
+        class="w-full h-full object-cover"
+        alt="Islamic Learning"
+      />
+    </div>
+
+    <!-- Right Content -->
+    <div class="relative bg-[#062757] text-white flex items-center">
+      <div class="absolute inset-0 bg-[#062757]/90"></div>
+
+      <div class="relative z-10 p-8 sm:p-12 lg:p-16">
+
+        <h2 class="text-3xl sm:text-4xl font-bold mb-3 leading-tight">
+          Join Azwa Institute of Islamic Studies & Languages
+        </h2>
+
+        <p class="text-green-400 text-lg font-semibold mb-4">
+          Enrollments for new students are now open
+        </p>
+
+        <p class="text-gray-200 leading-relaxed mb-6">
+          Islam has long taught that true peace is found in following its principles, 
+          a message unchanged for over 1400 years. In today’s busy world, parents often 
+          struggle to balance responsibilities while ensuring their children receive proper 
+          Islamic guidance.
+        </p>
+
+        <p class="text-gray-200 leading-relaxed mb-6">
+          Our trusted Institute makes this easier by offering engaging Islamic, Qur’anic 
+          and Arabic lessons for both kids and adults. We provide a supportive environment 
+          where families can learn and grow together at their own pace.
+        </p>
+
+        <p class="text-gray-200 leading-relaxed mb-8">
+          Our mission is to support learners of all ages, backgrounds, and languages who 
+          wish to study Islam and the Holy Qur’an from anywhere in the world.
+        </p>
+<a href="courses.html"
+   class="bg-green-500 hover:bg-green-600 text-white font-semibold px-6 py-3 rounded shadow-lg transition inline-block">
+  Enroll Now
+</a>
+
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="relative bg-[#062757] text-white py-16 md:py-24">
+
+  <!-- Background Image -->
+  <div class="absolute inset-0">
+    <img src="homepageimg.avif" class="w-full h-full object-cover" />
+    <div class="absolute inset-0 bg-[#062757]/80"></div>
+  </div>
+
+  <!-- Content -->
+  <div class="relative max-w-7xl mx-auto px-6 md:grid-cols-2 gap-10 items-center">
+
+    <!-- Left Side -->
+    <div>
+      <h2 class="text-3xl md:text-4xl font-bold text-green-400 mb-4">
+        About Our Institute
+      </h2>
+
+      <h1 class="text-xl md:text-2xl font-semibold leading-relaxed">
+        Azwa Institute of Islamic Studies & Languages (AIISL)
+      </h1>
+
+      <p class="mt-4 text-gray-200 leading-relaxed">
+        AIISL is a premier international online education platform dedicated to 
+        providing high-quality Islamic education since 2020.
+        Our mission is to support learners of all ages, backgrounds, and languages 
+        who wish to study Islam and the Holy Qur’an from anywhere in the world.
+      </p>
+
+      <p class="mt-4 text-gray-200 leading-relaxed">
+        Students receive age-appropriate and engaging instruction. 
+        Our qualified instructors combine professionalism, excellence, and 
+        a warm, friendly teaching approach—making the learning experience 
+        enjoyable and effective for beginners and advanced learners alike.
+      </p>
+
+      <a href="about.html"
+         class="inline-block mt-6 text-green-400 font-semibold hover:text-white transition flex items-center gap-2">
+        Learn More →
+      </a>
+    </div>
+
+    <!-- Right Side (Optional Image Placeholder or Keep Empty) -->
+    <div class="hidden md:block">
+      <!-- You can add an image or leave blank for a clean layout -->
+    </div>
+
+  </div>
+</section>
+<section class="bg-[#071A38] py-16 px-6">
+  <div class="max-w-7xl mx-auto">
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+      <!-- Card 1 -->
+      <a href="tutors.html">
+      <div class="bg-[#0B2554] rounded-2xl p-8 text-center shadow-md hover:shadow-xl transition">
+        <div class="w-10 h-10 mx-auto mb-5 rounded-full bg-[#1E3A8A] flex items-center justify-center">
+          <span class="w-2 h-2 rounded-full bg-green-400"></span>
+        </div>
+        <h3 class="text-lg font-semibold text-white mb-3">
+          Qualified Islamic Teachers
+        </h3>
+        <p class="text-gray-300 text-sm leading-relaxed">
+          Learn from expert Qur’an, Arabic, and Islamic Studies teachers with years of professional experience.
+        </p>
+      </div>
+</a>
+      <!-- Card 2 -->
+     
+      <div class="bg-[#0B2554] rounded-2xl p-8 text-center shadow-md hover:shadow-xl transition">
+        <div class="w-10 h-10 mx-auto mb-5 rounded-full bg-[#1E3A8A] flex items-center justify-center">
+          <span class="w-2 h-2 rounded-full bg-green-400"></span>
+        </div>
+        <h3 class="text-lg font-semibold text-white mb-3">
+          Flexible Online Classes
+        </h3>
+        <p class="text-gray-300 text-sm leading-relaxed">
+          Choose convenient class timings — ideal for kids, adults, and international students.
+        </p>
+      </div>
+
+<a href="courses.html">
+      <!-- Card 3 -->
+      <div class="bg-[#0B2554] rounded-2xl p-8 text-center shadow-md hover:shadow-xl transition">
+        <div class="w-10 h-10 mx-auto mb-5 rounded-full bg-[#1E3A8A] flex items-center justify-center">
+          <span class="w-2 h-2 rounded-full bg-green-400"></span>
+        </div>
+        <h3 class="text-lg font-semibold text-white mb-3">
+          Structured Islamic Courses
+        </h3>
+        <p class="text-gray-300 text-sm leading-relaxed">
+          Study Qur’an, Tajweed, Arabic, Hadith, Fiqh, and more through a guided curriculum.
+        </p>
+      </div>
+</a>
+      <!-- Card 4 -->
+      <div class="bg-[#0B2554] rounded-2xl p-8 text-center shadow-md hover:shadow-xl transition">
+        <div class="w-10 h-10 mx-auto mb-5 rounded-full bg-[#1E3A8A] flex items-center justify-center">
+          <span class="w-2 h-2 rounded-full bg-green-400"></span>
+        </div>
+        <h3 class="text-lg font-semibold text-white mb-3">
+          Worldwide Accessibility
+        </h3>
+        <p class="text-gray-300 text-sm leading-relaxed">
+          Students from USA, UK, Canada, Europe & Middle East can easily access our programs.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section 
+  class="w-full bg-[#061A3A] py-16 px-4"
+  style="font-family: 'Times New Roman', Times, serif;"
+>
+
+  <div class="max-w-6xl mx-auto text-center">
+
+    <h2 class="text-3xl md:text-4xl font-bold text-white mb-2">
+      What Our Students Say
+    </h2>
+    <p class="text-gray-300 mb-10">
+      Real feedback from learners at Azwa Institute of Islamic Studies & Languages
+    </p>
+
+    <!-- Swiper Slider Container -->
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+
+        <!-- Slide -->
+        <div class="swiper-slide">
+          <div class="bg-white p-8 rounded-xl shadow-lg">
+            <p class="text-gray-700 text-lg italic mb-6">
+              “AIISL has completely changed the way I study Qur’an. The teachers are patient, qualified, and incredibly supportive.”
+            </p>
+            <div class="flex items-center gap-4">
+              
+              <!-- Icon -->
+              <div class="w-14 h-14 rounded-full bg-[#E6F0FA] flex items-center justify-center">
+                <svg class="w-7 h-7 text-[#061A3A]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <circle cx="12" cy="8" r="4"/>
+                  <path d="M4 20c0-4 4-6 8-6s8 2 8 6"/>
+                </svg>
+              </div>
+
+              <div class="text-left">
+                <h4 class="font-semibold text-[#061A3A]">Ahmed Raza</h4>
+                <p class="text-gray-500 text-sm">Qur’an with Tajweed Student</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide -->
+        <div class="swiper-slide">
+          <div class="bg-white p-8 rounded-xl shadow-lg">
+            <p class="text-gray-700 text-lg italic mb-6">
+              “The Arabic classes are amazing. I can now understand basic Arabic conversation within weeks!”
+            </p>
+            <div class="flex items-center gap-4">
+              <div class="w-14 h-14 rounded-full bg-[#E6F0FA] flex items-center justify-center">
+                <svg class="w-7 h-7 text-[#061A3A]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <circle cx="12" cy="8" r="4"/>
+                  <path d="M4 20c0-4 4-6 8-6s8 2 8 6"/>
+                </svg>
+              </div>
+              <div class="text-left">
+                <h4 class="font-semibold text-[#061A3A]">Maria Khan</h4>
+                <p class="text-gray-500 text-sm">Arabic Language Student</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide -->
+        <div class="swiper-slide">
+          <div class="bg-white p-8 rounded-xl shadow-lg">
+            <p class="text-gray-700 text-lg italic mb-6">
+              “My kids enjoy learning Qur’an in fun and interactive classes. Highly recommended!”
+            </p>
+            <div class="flex items-center gap-4">
+              <div class="w-14 h-14 rounded-full bg-[#E6F0FA] flex items-center justify-center">
+                <svg class="w-7 h-7 text-[#061A3A]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <circle cx="12" cy="8" r="4"/>
+                  <path d="M4 20c0-4 4-6 8-6s8 2 8 6"/>
+                </svg>
+              </div>
+              <div class="text-left">
+                <h4 class="font-semibold text-[#061A3A]">Ayesha Ibrahim</h4>
+                <p class="text-gray-500 text-sm">Parent of 2 Students</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Repeat same icon structure for remaining slides -->
+
+      </div>
+
+      <!-- Pagination -->
+      <div class="swiper-pagination mt-6"></div>
+    </div>
+  </div>
+</section>
+
+
+<div id="whatsapp-widget" class="fixed bottom-6 right-6 z-50">
+  
+  <!-- Chat Box -->
+  <div id="chat-box" class="hidden mb-3 w-72 bg-white shadow-xl rounded-2xl border border-gray-200 overflow-hidden transition-all duration-300">
+    <div class="bg-green-600 text-white p-4 flex items-center justify-between">
+      <div>
+        <h3 class="font-bold text-lg">WhatsApp Chat</h3>
+        <p class="text-sm text-white/80">Great White Cleaning Support</p>
+      </div>
+      <button id="close-chat" class="text-white text-xl leading-none">&times;</button>
+    </div>
+
+    <div class="p-4 text-gray-700 text-sm">
+      👋 **Hello!**  
+      How can we help you today?
+    </div>
+
+    <div class="p-4 bg-gray-100">
+      <a href="https://wa.me/923120177376" 
+         target="_blank"
+         class="w-full block text-center bg-green-600 text-white font-semibold py-2 rounded-xl shadow hover:bg-green-700 transition">
+        Start Chat on WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <!-- WhatsApp Floating Button -->
+  <button id="chat-btn"
+          class="bg-green-600 hover:bg-green-700 text-white w-14 h-14 rounded-full shadow-2xl flex items-center justify-center animate-bounce">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" class="w-8 h-8">
+  </button>
+</div>
+
+<script>
+  const chatBtn = document.getElementById("chat-btn");
+  const chatBox = document.getElementById("chat-box");
+  const closeChat = document.getElementById("close-chat");
+
+  chatBtn.addEventListener("click", () => {
+    chatBox.classList.toggle("hidden");
+  });
+
+  closeChat.addEventListener("click", () => {
+    chatBox.classList.add("hidden");
+  });
+</script>
+
+<footer class="bg-[#0d0f11] text-gray-300 pt-12 pb-6">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-10">
+
+    <!-- Logo + Address -->
+    <div>
+      <h2 class="text-xl font-semibold flex items-center gap-2">
+        Azwa Institute of Islamic Studies and Languages
+      </h2>
+
+
+     
+
+      <div class="w-24 h-[2px] bg-green-500 mt-4"></div>
+    </div>
+
+    <!-- Our Campus -->
+    <div>
+      <h3 class="text-white text-lg font-semibold border-b border-green-500 inline-block pb-1">
+        Quick Links
+      </h3>
+
+      <ul class="mt-5 space-y-2 text-sm">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="courses.html"> Courses</a></li>
+        <li><a href="contact.html"> Contact</a></li>
+        
+      </ul>
+    </div>
+
+    <!-- Campus Life -->
+    <div>
+      <h3 class="text-white text-lg font-semibold border-b border-green-500 inline-block pb-1">
+        Courses
+      </h3>
+
+      <ul class="mt-5 space-y-2 text-sm">
+        <li>Basic Arabic Qaida</li>
+        <li>Recitation of Quraan</li>
+        <li>Tajweed Course</li>
+        <li>Memorization of Quraan</li>
+      </ul>
+    </div>
+
+    <!-- Academics -->
+    <div>
+      <h3 class="text-white text-lg font-semibold border-b border-green-500 inline-block pb-1">
+        Contact Us At
+      </h3>
+
+      <ul class="mt-5 space-y-2 text-sm">
+        <li>+92 312 0177376</li>
+        <li>ailonline9.4ins@gmail.com</li>
+       
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="border-t border-gray-700 mt-12 pt-6">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+
+      <p class="text-sm">Copyright © 2025, All Rights Reserved.</p>
+
+    
+
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+  var swiper = new Swiper(".mySwiper", {
+    loop: true,
+    autoplay: {
+      delay: 3000,
+      disableOnInteraction: false,
+    },
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+  });
+</script>
+
+
+</body>
+</html>

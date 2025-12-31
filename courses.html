@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Azwa Institute of Islamic Studies and Languages
+</title>
+  <!-- Swiper CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+<link rel="icon" type="image/png" href="logo.png" />
+
+<style>
+    .course {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+</style>
+</head>
+<body class="font-sans">
+  <!-- Top Bar -->
+ 
+  <!-- Navbar -->
+<header id="mainHeader" class="fixed top-0 left-0 w-full z-50 bg-[#1E4F91]">
+
+  <div class="max-w-7xl mx-auto flex items-center py-4 px-6">
+
+    <!-- Logo -->
+  <div class="flex items-center ml-12 md:ml-10">
+
+      <img src="NewLogoAzwa.png"
+           class="w-10 h-14 scale-[4.5] object-contain"
+           alt="logo" />
+    </div>
+
+    <!-- Desktop Menu -->
+    <nav class="hidden md:flex flex-1 justify-center items-center gap-10 text-white font-medium">
+      <a href="index.html" class="navLink hover:text-[#4F8FD9] transition">Home</a>
+      <a href="about.html" class="navLink hover:text-[#4F8FD9] transition">About</a>
+      <a href="courses.html" class="text-[#4F8FD9]">Courses</a>
+      <a href="fee.html" class="navLink hover:text-[#4F8FD9] transition">Fee Structure</a>
+      <a href="tutors.html" class="navLink hover:text-[#4F8FD9] transition">Our Tutors</a>
+      <a href="contact.html" class="navLink hover:text-[#4F8FD9] transition">Contact</a>
+    </nav>
+
+    <!-- ✅ Mobile Toggle (RIGHT SIDE FIX) -->
+    <button id="mobile-btn" class="md:hidden ml-auto text-3xl text-white">
+      ☰
+    </button>
+
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu"
+       class="hidden md:hidden bg-white px-6 py-4 shadow absolute top-full left-0 w-full z-50">
+    <a class="block py-2 border-b" href="index.html">Home</a>
+    <a class="block py-2 border-b" href="about.html">About</a>
+    <a class="block py-2 border-b font-semibold text-[#4F8FD9]" href="courses.html">Courses</a>
+        <a class="block py-2 border-b" href="fee.html">Fee Structure</a>
+            <a class="block py-2 border-b" href="tutors.html">Our Tutors</a>
+    <a class="block py-2" href="contact.html">Contact</a>
+  </div>
+</header>
+
+
+  <script>
+    const mobileBtn = document.getElementById("mobile-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+
+    mobileBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+  </script>
+
+
+<!-- Professional Courses Section with Expand/Collapse -->
+<style>
+  /* Smooth slide-down animation */
+  .dropdown-open {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+  }
+
+  .dropdown-close {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+</style>
+
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+
+<style>
+  /* Smooth scrollbar for overlay */
+  .overlay::-webkit-scrollbar {
+    width: 6px;
+  }
+  .overlay::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 10px;
+  }
+</style>
+
+<section class="bg-gray-50 py-28">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+
+    <h2 class="text-5xl font-extrabold text-center text-gray-900 mb-16">
+      Our Courses
+    </h2>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+      <!-- COURSE CARD -->
+     <div class="course relative rounded-2xl overflow-hidden shadow-xl group cursor-pointer" style="font-family: 'Times New Roman', Times, serif;">
+
+    <img src="course1.webp" class="w-full h-56 object-cover">
+
+    <div class="p-5 bg-white flex justify-between items-center">
+        <h3 class="text-xl font-semibold">Basic Arabic Qaida</h3>
+        <span class="toggle text-3xl font-bold select-none cursor-pointer">+</span>
+    </div>
+
+    <!-- OVERLAY DETAIL -->
+    <div class="overlay absolute inset-0 bg-black bg-opacity-70 text-white p-6 opacity-0 invisible 
+                transition-all duration-300 backdrop-blur-md overflow-y-auto">
+
+        <!-- CLOSE BUTTON -->
+        <button class="close-btn absolute top-4 right-5 text-4xl font-bold">
+            &times;
+        </button>
+
+        <h3 class="text-3xl font-bold mb-4">Basic Arabic Qaida</h3>
+
+        <p class="text-lg leading-relaxed pb-10">
+            This course provides a foundational introduction to Qur’an recitation and the Arabic language by guiding students through Arabic alphabet recognition, proper pronunciation, and essential rules of letter joining.
+        </p>
+
+    </div>
+</div>
+
+
+
+         <div class="course relative rounded-2xl overflow-hidden shadow-xl group cursor-pointer">
+
+        <img src="course2.jpg"
+          class="w-full h-56 object-cover">
+
+        <div class="p-5 bg-white flex justify-between items-center">
+          <h3 class="text-xl font-semibold">Recitation of Quraan</h3>
+          <span class="toggle text-3xl font-bold select-none cursor-pointer">+</span>
+        </div>
+
+        <!-- OVERLAY DETAIL -->
+        <div class="overlay absolute inset-0 bg-black bg-opacity-70 text-white p-6 opacity-0 invisible 
+                    transition-all duration-300 backdrop-blur-md overflow-y-auto">
+
+          <!-- CLOSE BUTTON -->
+          <button class="close-btn absolute top-4 right-5 text-4xl font-bold">
+            &times;
+          </button>
+
+          <h3 class="text-3xl font-bold mb-4">Recitation of Quraan</h3>
+
+          <p class="text-lg leading-relaxed pb-10">
+         This course guides students in learning correct Qur’an pronunciation through key Tajweed rules and developing a smooth, beautiful recitation style.
+
+          </p>
+
+        </div>
+      </div>
+
+        <div class="course relative rounded-2xl overflow-hidden shadow-xl group cursor-pointer">
+
+        <img src="course3.jpg"
+          class="w-full h-56 object-cover">
+
+        <div class="p-5 bg-white flex justify-between items-center">
+          <h3 class="text-xl font-semibold">Tajweed Course </h3>
+          <span class="toggle text-3xl font-bold select-none cursor-pointer">+</span>
+        </div>
+
+        <!-- OVERLAY DETAIL -->
+        <div class="overlay absolute inset-0 bg-black bg-opacity-70 text-white p-6 opacity-0 invisible 
+                    transition-all duration-300 backdrop-blur-md overflow-y-auto">
+
+          <!-- CLOSE BUTTON -->
+          <button class="close-btn absolute top-4 right-5 text-4xl font-bold">
+            &times;
+          </button>
+
+          <h3 class="text-3xl font-bold mb-4">Tajweed Course </h3>
+
+          <p class="text-lg leading-relaxed pb-10">
+         This course equips students with all essential Tajweed principles, ensuring correct and melodious Qur’anic recitation with proper pronunciation and articulation.
+
+          </p>
+
+        </div>
+      </div>
+
+         <div class="course relative rounded-2xl overflow-hidden shadow-xl group cursor-pointer">
+
+        <img src="course4.jpg"
+          class="w-full h-56 object-cover">
+
+        <div class="p-5 bg-white flex justify-between items-center">
+          <h3 class="text-xl font-semibold">Quraan with Translation</h3>
+          <span class="toggle text-3xl font-bold select-none cursor-pointer">+</span>
+        </div>
+
+        <!-- OVERLAY DETAIL -->
+        <div class="overlay absolute inset-0 bg-black bg-opacity-70 text-white p-6 opacity-0 invisible 
+                    transition-all duration-300 backdrop-blur-md overflow-y-auto">
+
+          <!-- CLOSE BUTTON -->
+          <button class="close-btn absolute top-4 right-5 text-4xl font-bold">
+            &times;
+          </button>
+
+          <h3 class="text-3xl font-bold mb-4">Quraan with Translation </h3>
+
+          <p class="text-lg leading-relaxed pb-10">
+       This course provides students with a comprehensive understanding of the meanings of the Holy Qur’an, helping them to appreciate its guidance, messages, and relevance in daily life.
+
+          </p>
+
+        </div>
+      </div>
+
+        <div class="course relative rounded-2xl overflow-hidden shadow-xl group cursor-pointer">
+
+        <img src="course5.webp"
+          class="w-full h-56 object-cover">
+
+        <div class="p-5 bg-white flex justify-between items-center">
+          <h3 class="text-xl font-semibold">Quraan with Tafseer</h3>
+          <span class="toggle text-3xl font-bold select-none cursor-pointer">+</span>
+        </div>
+
+        <!-- OVERLAY DETAIL -->
+        <div class="overlay absolute inset-0 bg-black bg-opacity-70 text-white p-6 opacity-0 invisible 
+                    transition-all duration-300 backdrop-blur-md overflow-y-auto">
+
+          <!-- CLOSE BUTTON -->
+          <button class="close-btn absolute top-4 right-5 text-4xl font-bold">
+            &times;
+          </button>
+
+          <h3 class="text-3xl font-bold mb-4">Quraan with Tafseer </h3>
+
+          <p class="text-lg leading-relaxed pb-10">
+  This course guides students in understanding the meanings of the Holy Qur’an, alongside studying the context and historical background of its verses and chapters.
+
+          </p>
+
+        </div>
+      </div>
+
+       <div class="course relative rounded-2xl overflow-hidden shadow-xl group cursor-pointer">
+
+        <img src="course6.jpg"
+          class="w-full h-56 object-cover">
+
+        <div class="p-5 bg-white flex justify-between items-center">
+          <h3 class="text-xl font-semibold">Basic Arabic Speaking Course</h3>
+          <span class="toggle text-3xl font-bold select-none cursor-pointer">+</span>
+        </div>
+
+        <!-- OVERLAY DETAIL -->
+        <div class="overlay absolute inset-0 bg-black bg-opacity-70 text-white p-6 opacity-0 invisible 
+                    transition-all duration-300 backdrop-blur-md overflow-y-auto">
+
+          <!-- CLOSE BUTTON -->
+          <button class="close-btn absolute top-4 right-5 text-4xl font-bold">
+            &times;
+          </button>
+
+          <h3 class="text-3xl font-bold mb-4">Basic Arabic Speaking Course</h3>
+
+          <p class="text-lg leading-relaxed pb-10">
+  This course provides a strong foundation in Arabic, enabling students to read the Qur’an with understanding and engage in simple conversations.
+
+          </p>
+
+        </div>
+      </div>
+        <div class="course relative rounded-2xl overflow-hidden shadow-xl group cursor-pointer">
+
+        <img src="course7.jpg"
+          class="w-full h-56 object-cover">
+
+        <div class="p-5 bg-white flex justify-between items-center">
+          <h3 class="text-xl font-semibold">Memorization of Quraan</h3>
+          <span class="toggle text-3xl font-bold select-none cursor-pointer">+</span>
+        </div>
+
+        <!-- OVERLAY DETAIL -->
+        <div class="overlay absolute inset-0 bg-black bg-opacity-70 text-white p-6 opacity-0 invisible 
+                    transition-all duration-300 backdrop-blur-md overflow-y-auto">
+
+          <!-- CLOSE BUTTON -->
+          <button class="close-btn absolute top-4 right-5 text-4xl font-bold">
+            &times;
+          </button>
+
+          <h3 class="text-3xl font-bold mb-4">Memorization of Quraan</h3>
+
+          <p class="text-lg leading-relaxed pb-10">
+ This course provides personalized guidance from our expert teachers to help students memorize the Holy Qur’an with confidence, using practical and student-friendly techniques.
+
+          </p>
+
+        </div>
+      </div>
+
+       <div class="course relative rounded-2xl overflow-hidden shadow-xl group cursor-pointer">
+
+        <img src="course8.webp"
+          class="w-full h-56 object-cover">
+
+        <div class="p-5 bg-white flex justify-between items-center">
+          <h3 class="text-xl font-semibold">Basic Understanding of Islam</h3>
+          <span class="toggle text-3xl font-bold select-none cursor-pointer">+</span>
+        </div>
+
+        <!-- OVERLAY DETAIL -->
+        <div class="overlay absolute inset-0 bg-black bg-opacity-70 text-white p-6 opacity-0 invisible 
+                    transition-all duration-300 backdrop-blur-md overflow-y-auto">
+
+          <!-- CLOSE BUTTON -->
+          <button class="close-btn absolute top-4 right-5 text-4xl font-bold">
+            &times;
+          </button>
+
+          <h3 class="text-3xl font-bold mb-4">Basic Understanding of Islam</h3>
+
+          <p class="text-lg leading-relaxed pb-10">
+This course is designed to provide children and adults with a clear and foundational understanding of the basic teachings of Islam. Islam is a religion of peace that guides us to live a righteous and disciplined life in accordance with the commands of Allah. Before one can fully practice Islam, it is essential to learn its fundamental principles.
+Every Muslim should be able to distinguish between what is halal (permissible) and haram (prohibited) so they can make responsible choices and lead a morally sound life. 
+This course has been carefully developed for young learners who wish to understand the core teachings of Islam and gain the obligatory knowledge every Muslim should know.
+Through this program, children learn how to live according to Islamic values, avoid sinful behavior, and cultivate a pure and upright lifestyle. Our platform makes it convenient for Muslim families to learn about the Qur’an and deepen their understanding of Islam from the comfort of their own home.
+
+          </p>
+
+        </div>
+      </div>
+      <!-- SAME STRUCTURE FOR ALL CARDS BELOW -->
+      <!-- (You already added them — just keep your cards as is)
+           Only change required is: 
+           1) Add close button
+           2) Add overflow-y-auto in overlay
+      -->
+
+    </div>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll(".course").forEach(card => {
+    const btn = card.querySelector(".toggle");
+    const overlay = card.querySelector(".overlay");
+    const closeBtn = card.querySelector(".close-btn");
+
+    // Open Overlay
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+
+      // Close others
+      document.querySelectorAll(".overlay").forEach(o => {
+        if (o !== overlay) {
+          o.classList.add("opacity-0", "invisible");
+        }
+      });
+
+      overlay.classList.toggle("opacity-0");
+      overlay.classList.toggle("invisible");
+    });
+
+    // Close Overlay
+    closeBtn.addEventListener("click", () => {
+      overlay.classList.add("opacity-0", "invisible");
+    });
+  });
+</script>
+
+
+
+<div id="whatsapp-widget" class="fixed bottom-6 right-6 z-50">
+  
+  <!-- Chat Box -->
+  <div id="chat-box" class="hidden mb-3 w-72 bg-white shadow-xl rounded-2xl border border-gray-200 overflow-hidden transition-all duration-300">
+    <div class="bg-green-600 text-white p-4 flex items-center justify-between">
+      <div>
+        <h3 class="font-bold text-lg">WhatsApp Chat</h3>
+        <p class="text-sm text-white/80">Great White Cleaning Support</p>
+      </div>
+      <button id="close-chat" class="text-white text-xl leading-none">&times;</button>
+    </div>
+
+    <div class="p-4 text-gray-700 text-sm">
+      👋 **Hello!**  
+      How can we help you today?
+    </div>
+
+    <div class="p-4 bg-gray-100">
+      <a href="https://wa.me/923120177376" 
+         target="_blank"
+         class="w-full block text-center bg-green-600 text-white font-semibold py-2 rounded-xl shadow hover:bg-green-700 transition">
+        Start Chat on WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <!-- WhatsApp Floating Button -->
+  <button id="chat-btn"
+          class="bg-green-600 hover:bg-green-700 text-white w-14 h-14 rounded-full shadow-2xl flex items-center justify-center animate-bounce">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" class="w-8 h-8">
+  </button>
+</div>
+
+<script>
+  const chatBtn = document.getElementById("chat-btn");
+  const chatBox = document.getElementById("chat-box");
+  const closeChat = document.getElementById("close-chat");
+
+  chatBtn.addEventListener("click", () => {
+    chatBox.classList.toggle("hidden");
+  });
+
+  closeChat.addEventListener("click", () => {
+    chatBox.classList.add("hidden");
+  });
+</script>
+
+<footer class="bg-[#0d0f11] text-gray-300 pt-12 pb-6">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-10">
+
+    <!-- Logo + Address -->
+    <div>
+      <h2 class="text-xl font-semibold flex items-center gap-2">
+        Azwa Institute of Islamic Studies and Languages
+      </h2>
+
+
+     
+
+      <div class="w-24 h-[2px] bg-green-500 mt-4"></div>
+    </div>
+
+    <!-- Our Campus -->
+    <div>
+      <h3 class="text-white text-lg font-semibold border-b border-green-500 inline-block pb-1">
+        Quick Links
+      </h3>
+
+      <ul class="mt-5 space-y-2 text-sm">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="courses.html"> Courses</a></li>
+        <li><a href="contact.html"> Contact</a></li>
+        
+      </ul>
+    </div>
+
+    <!-- Campus Life -->
+    <div>
+      <h3 class="text-white text-lg font-semibold border-b border-green-500 inline-block pb-1">
+        Courses
+      </h3>
+
+      <ul class="mt-5 space-y-2 text-sm">
+        <li>Basic Arabic Qaida</li>
+        <li>Recitation of Quraan</li>
+        <li>Tajweed Course</li>
+        <li>Memorization of Quraan</li>
+      </ul>
+    </div>
+
+    <!-- Academics -->
+    <div>
+      <h3 class="text-white text-lg font-semibold border-b border-green-500 inline-block pb-1">
+        Contact Us At
+      </h3>
+
+      <ul class="mt-5 space-y-2 text-sm">
+        <li>+92 312 0177376</li>
+        <li>ailonline9.4ins@gmail.com</li>
+       
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="border-t border-gray-700 mt-12 pt-6">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+
+      <p class="text-sm">Copyright © 2025, All Rights Reserved.</p>
+
+    
+
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+  var swiper = new Swiper(".mySwiper", {
+    loop: true,
+    autoplay: {
+      delay: 3000,
+      disableOnInteraction: false,
+    },
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+  });
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Azwa Institute of Islamic Studies and Languages
+</title>
+  <!-- Swiper CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+<link rel="icon" type="image/png" href="logo.png" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+
+
+</head>
+<body class="font-sans">
+<header id="mainHeader" class="fixed top-0 left-0 w-full z-50 bg-[#1E4F91]">
+
+  <div class="max-w-7xl mx-auto flex items-center py-4 px-6">
+
+    <!-- Logo -->
+  <div class="flex items-center ml-12 md:ml-10">
+
+      <img src="NewLogoAzwa.png"
+           class="w-10 h-14 scale-[4.5] object-contain"
+           alt="logo" />
+    </div>
+
+    <!-- Desktop Menu -->
+    <nav class="hidden md:flex flex-1 justify-center items-center gap-10 text-white font-medium">
+      <a href="index.html" class="navLink hover:text-[#4F8FD9] transition">Home</a>
+      <a href="about.html" class="navLink hover:text-[#4F8FD9] transition">About</a>
+      <a href="courses.html" class="navLink hover:text-[#4F8FD9] transition">Courses</a>
+      <a href="fee.html" class="navLink hover:text-[#4F8FD9] transition">Fee Structure</a>
+      <a href="tutors.html" class="navLink hover:text-[#4F8FD9] transition">Our Tutors</a>
+      <a href="contact.html" class="text-[#4F8FD9]">Contact</a>
+    </nav>
+
+    <!-- ✅ Mobile Toggle (RIGHT SIDE FIX) -->
+    <button id="mobile-btn" class="md:hidden ml-auto text-3xl text-white">
+      ☰
+    </button>
+
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu"
+       class="hidden md:hidden bg-white px-6 py-4 shadow absolute top-full left-0 w-full z-50">
+    <a class="block py-2 border-b" href="index.html">Home</a>
+    <a class="block py-2 border-b" href="about.html">About</a>
+    <a class="block py-2 border-b" href="courses.html">Courses</a>
+        <a class="block py-2 border-b" href="fee.html">Fee Structure</a>
+            <a class="block py-2 border-b" href="tutors.html">Our Tutors</a>
+    <a class="block py-2 border-b font-semibold text-[#4F8FD9]" href="contact.html">Contact</a>
+  </div>
+</header>
+
+<script>
+  const mobileBtn = document.getElementById("mobile-btn");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  mobileBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+</script>
+
+<section 
+  class="relative py-28 overflow-hidden bg-fixed bg-center bg-cover"
+  style="background-image: url('slider1.png');"
+>
+
+  <!-- Dark Overlay -->
+  <div class="absolute inset-0 bg-[#061A3A]/80"></div>
+
+  <!-- Soft Glow -->
+  <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,255,255,0.15),transparent_65%)]"></div>
+
+  <div class="relative max-w-7xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-20">
+      <h2 class="text-4xl md:text-5xl font-extrabold text-white tracking-wide">
+        Contact Us
+      </h2>
+      <p class="text-gray-200 text-lg mt-4 max-w-2xl mx-auto">
+        We are here to guide you with enrollment, Quran classes, and all your questions
+      </p>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-16 items-start">
+
+      <!-- LEFT INFO -->
+      <div class="space-y-10">
+
+        <!-- Email -->
+       <a href="mailto:ailonline9.4ins@gmail.com"
+   class="flex items-center gap-6 bg-white/85 backdrop-blur-xl p-6 rounded-2xl shadow-2xl hover:-translate-y-2 transition hover:shadow-3xl">
+
+  <div class="w-16 h-16 rounded-full bg-[#1E4F91] text-white flex items-center justify-center text-2xl shadow-lg">
+    <i class="fa-solid fa-envelope"></i>
+  </div>
+
+  <div>
+    <h3 class="text-xl font-semibold text-[#061A3A]">Email Us</h3>
+    <p class="text-gray-600 text-lg break-all">
+      ailonline9.4ins@gmail.com
+    </p>
+  </div>
+</a>
+
+
+        <!-- WhatsApp -->
+    <a href="https://wa.me/923120177376?text=Assalamualaikum%20I%20would%20like%20to%20get%20information%20about%20Quran%20classes."
+   target="_blank"
+   class="flex items-center gap-6 bg-white/85 backdrop-blur-xl p-6 rounded-2xl shadow-2xl hover:-translate-y-2 transition hover:shadow-3xl">
+
+  <div class="w-16 h-16 rounded-full bg-[#25D366] text-white flex items-center justify-center text-2xl shadow-lg">
+    <i class="fa-brands fa-whatsapp"></i>
+  </div>
+
+  <div>
+    <h3 class="text-xl font-semibold text-[#061A3A]">WhatsApp</h3>
+    <p class="text-gray-600 text-lg">
+      +92 312 0177376
+    </p>
+  </div>
+</a>
+
+
+    <p class="text-gray-200 text-lg leading-relaxed">
+  Our team is available <strong>24/7</strong>.  
+  Feel free to contact us anytime  we’ll respond as soon as possible.
+</p>
+
+      </div>
+
+      <!-- RIGHT FORM -->
+      <div class="bg-white/90 backdrop-blur-2xl rounded-3xl p-10 shadow-2xl border border-white/40 hover:-translate-y-2 transition">
+
+        <form class="space-y-7">
+
+          <div>
+            <label class="text-[#061A3A] font-semibold">Your Name</label>
+            <input type="text"
+              class="w-full mt-2 px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-indigo-500 outline-none"
+              placeholder="Enter your name">
+          </div>
+
+          <div>
+            <label class="text-[#061A3A] font-semibold">Your Email</label>
+            <input type="email"
+              class="w-full mt-2 px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-indigo-500 outline-none"
+              placeholder="Enter your email">
+          </div>
+
+          <div>
+            <label class="text-[#061A3A] font-semibold">Message</label>
+            <textarea
+              class="w-full mt-2 px-4 py-3 h-36 rounded-xl border border-gray-300 focus:ring-2 focus:ring-indigo-500 outline-none"
+              placeholder="Write your message..."></textarea>
+          </div>
+
+          <button
+            class="w-full py-4 rounded-xl bg-indigo-600 text-white text-lg font-semibold shadow-xl hover:bg-indigo-700 hover:scale-[1.02] transition">
+            Send Message
+          </button>
+
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<div id="whatsapp-widget" class="fixed bottom-6 right-6 z-50">
+  
+  <!-- Chat Box -->
+  <div id="chat-box" class="hidden mb-3 w-72 bg-white shadow-xl rounded-2xl border border-gray-200 overflow-hidden transition-all duration-300">
+    <div class="bg-green-600 text-white p-4 flex items-center justify-between">
+      <div>
+        <h3 class="font-bold text-lg">WhatsApp Chat</h3>
+        <p class="text-sm text-white/80">Great White Cleaning Support</p>
+      </div>
+      <button id="close-chat" class="text-white text-xl leading-none">&times;</button>
+    </div>
+
+    <div class="p-4 text-gray-700 text-sm">
+      👋 **Hello!**  
+      How can we help you today?
+    </div>
+
+    <div class="p-4 bg-gray-100">
+      <a href="https://wa.me/923120177376" 
+         target="_blank"
+         class="w-full block text-center bg-green-600 text-white font-semibold py-2 rounded-xl shadow hover:bg-green-700 transition">
+        Start Chat on WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <!-- WhatsApp Floating Button -->
+  <button id="chat-btn"
+          class="bg-green-600 hover:bg-green-700 text-white w-14 h-14 rounded-full shadow-2xl flex items-center justify-center animate-bounce">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" class="w-8 h-8">
+  </button>
+</div>
+
+<script>
+  const chatBtn = document.getElementById("chat-btn");
+  const chatBox = document.getElementById("chat-box");
+  const closeChat = document.getElementById("close-chat");
+
+  chatBtn.addEventListener("click", () => {
+    chatBox.classList.toggle("hidden");
+  });
+
+  closeChat.addEventListener("click", () => {
+    chatBox.classList.add("hidden");
+  });
+</script>
+
+
+
+<footer class="bg-[#0d0f11] text-gray-300 pt-12 pb-6">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-10">
+
+    <!-- Logo + Address -->
+    <div>
+      <h2 class="text-xl font-semibold flex items-center gap-2">
+        Azwa Institute of Islamic Studies and Languages
+      </h2>
+
+
+     
+
+      <div class="w-24 h-[2px] bg-green-500 mt-4"></div>
+    </div>
+
+    <!-- Our Campus -->
+    <div>
+      <h3 class="text-white text-lg font-semibold border-b border-green-500 inline-block pb-1">
+        Quick Links
+      </h3>
+
+      <ul class="mt-5 space-y-2 text-sm">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="courses.html"> Courses</a></li>
+        <li><a href="contact.html"> Contact</a></li>
+        
+      </ul>
+    </div>
+
+    <!-- Campus Life -->
+    <div>
+      <h3 class="text-white text-lg font-semibold border-b border-green-500 inline-block pb-1">
+        Courses
+      </h3>
+
+      <ul class="mt-5 space-y-2 text-sm">
+        <li>Basic Arabic Qaida</li>
+        <li>Recitation of Quraan</li>
+        <li>Tajweed Course</li>
+        <li>Memorization of Quraan</li>
+      </ul>
+    </div>
+
+    <!-- Academics -->
+    <div>
+      <h3 class="text-white text-lg font-semibold border-b border-green-500 inline-block pb-1">
+        Contact Us At
+      </h3>
+
+      <ul class="mt-5 space-y-2 text-sm">
+        <li>+92 312 0177376</li>
+        <li>ailonline9.4ins@gmail.com</li>
+       
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="border-t border-gray-700 mt-12 pt-6">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+
+      <p class="text-sm">Copyright © 2025, All Rights Reserved.</p>
+
+    
+
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+  var swiper = new Swiper(".mySwiper", {
+    loop: true,
+    autoplay: {
+      delay: 3000,
+      disableOnInteraction: false,
+    },
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+  });
+</script>
+
+
+</body>
+</html>
